@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "perfhud",
+  "version": "1.0.0",
+  "name": "PerfHUD",
+  "description": "15 movable HUD modules with a card menu and a GPU-based theme.",
+  "authors": ["PerfHUD contributors"],
+  "license": "MIT",
+  "icon": "assets/perfhud/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["perfhud.PerfHud"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.17.0", "fabric-api": "*" }
+}
